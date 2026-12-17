@@ -1,0 +1,14 @@
+# Raw MOENV downloads: not redistributed here; see README "Get the data"
+data/raw/*
+!data/raw/README.md
+
+# Everything the scripts write
+output/
+cache/
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+Rplots.pdf

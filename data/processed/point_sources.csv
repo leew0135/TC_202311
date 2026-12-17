@@ -1,0 +1,30 @@
+source_id,group,has_cems,cno,lat,lon,coord_source
+L0200633,A1_harbor,True,L0200633,24.226897,120.493911,Global Energy Monitor
+L0200473,A1_harbor,True,L0200473,24.21278,120.48111,Wikipedia
+L91A3247,A1_harbor,True,L91A3247,24.26541,120.50243,OSM/Nominatim
+L9101748,A1_harbor,True,L9101748,24.26433,120.49558,OSM/Nominatim
+N15A1186,A2_changbin,True,N15A1186,24.1545,120.4354,OSM/Nominatim
+N1504207,A2_changbin,True,N1504207,24.1263826,120.4310475,Global Energy Monitor
+N1505633,A2_changbin,True,N1505633,24.1291916,120.4221419,Global Energy Monitor
+TIP,B_basin,False,,24.1675803,120.6000978,OSM/Nominatim
+B2402442,B_basin,True,B2402442,24.1525505,120.5987711,OSM/Nominatim
+TPMP,B_basin,False,,24.14816,120.59705,OSM/Nominatim (approx.)
+CTSP_TC,B_basin,False,,24.2112346,120.6168244,OSM/Nominatim
+L0056153,B_basin,True,L0056153,24.0973614,120.6195024,OSM/Nominatim
+L9201289,C_north,True,L9201289,24.2877459,120.6981479,OSM/Nominatim
+L9200693,C_north,True,L9200693,24.28541,120.72607,OSM/Nominatim
+K7000764,C_north,True,K7000764,24.489917,120.67111,Wikipedia
+N3201030,far_field,True,N3201030,23.82694,120.46153,OSM/Nominatim
+N1400562,far_field,True,N1400562,23.8692,120.36173,OSM/Nominatim
+N14A1507,far_field,True,N14A1507,23.8692,120.36173,OSM/Nominatim
+K6801089,far_field,True,K6801089,,,
+K7107366,far_field,True,K7107366,,,
+K7201001,far_field,True,K7201001,,,
+P4600987,far_field,True,P4600987,,,
+P5801719,far_field,True,P5801719,,,
+P5801728,far_field,True,P5801728,,,
+P5802074,far_field,True,P5802074,,,
+P5802092,far_field,True,P5802092,,,
+P5802421,far_field,True,P5802421,,,
+P5802430,far_field,True,P5802430,,,
+P6201053,far_field,True,P6201053,,,
